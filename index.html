@@ -1,0 +1,1516 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Supitchaya Profile</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <style>
+
+        /* ========================================
+           RESET
+        ======================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+
+        /* ========================================
+           BODY
+        ======================================== */
+
+        body {
+
+            background:
+                radial-gradient(
+                    circle at 10% 20%,
+                    #075985 0%,
+                    transparent 30%
+                ),
+
+                radial-gradient(
+                    circle at 90% 80%,
+                    #1d4ed8 0%,
+                    transparent 30%
+                ),
+
+                linear-gradient(
+                    135deg,
+                    #020617,
+                    #06152d,
+                    #0b1f3a
+                );
+
+            background-size: 200% 200%;
+
+            animation: bgMove 12s ease infinite;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            min-height: 100vh;
+
+            padding: 30px;
+
+            transition: .5s;
+
+        }
+
+
+        /* ========================================
+           BACKGROUND ANIMATION
+        ======================================== */
+
+        @keyframes bgMove {
+
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+
+        }
+
+
+        /* ========================================
+           CONTAINER
+        ======================================== */
+
+        .container {
+
+            width: 100%;
+
+            max-width: 1050px;
+
+        }
+
+
+        /* ========================================
+           MAIN CARD
+        ======================================== */
+
+        .card {
+
+            position: relative;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(15, 23, 42, .97),
+                    rgba(8, 25, 50, .95)
+                );
+
+            border: 1px solid rgba(56, 189, 248, .25);
+
+            border-top: 5px solid #38bdf8;
+
+            border-radius: 28px;
+
+            padding: 35px;
+
+            box-shadow:
+                0 30px 80px rgba(0, 0, 0, .55),
+                0 0 40px rgba(14, 165, 233, .12);
+
+            backdrop-filter: blur(20px);
+
+            animation: fade .7s;
+
+            overflow: hidden;
+
+        }
+
+
+        /* แสงด้านหลัง */
+
+        .card::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 300px;
+
+            height: 300px;
+
+            background: #0ea5e9;
+
+            opacity: .08;
+
+            filter: blur(80px);
+
+            border-radius: 50%;
+
+            top: -120px;
+
+            right: -100px;
+
+            pointer-events: none;
+
+        }
+
+
+        /* ========================================
+           CARD ANIMATION
+        ======================================== */
+
+        @keyframes fade {
+
+            from {
+
+                opacity: 0;
+
+                transform:
+                    translateY(40px)
+                    scale(.98);
+
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform:
+                    translateY(0)
+                    scale(1);
+
+            }
+
+        }
+
+
+        /* ========================================
+           HEADER
+        ======================================== */
+
+        .header {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            margin-bottom: 30px;
+
+        }
+
+
+        .header h1 {
+
+            color: #38bdf8;
+
+            font-size: 34px;
+
+            font-weight: 700;
+
+            text-shadow:
+                0 0 20px rgba(56, 189, 248, .45);
+
+        }
+
+
+        /* ========================================
+           LIGHT / DARK BUTTON
+        ======================================== */
+
+        .theme {
+
+            display: flex;
+
+            gap: 10px;
+
+        }
+
+
+        .theme button {
+
+            padding: 10px 18px;
+
+            border-radius: 12px;
+
+            cursor: pointer;
+
+            font-weight: 600;
+
+            transition: .3s;
+
+        }
+
+
+        .light {
+
+            background: #e0f2fe;
+
+            color: #075985;
+
+            border: 1px solid #7dd3fc;
+
+        }
+
+
+        .dark {
+
+            background: #020617;
+
+            color: #e0f2fe;
+
+            border: 1px solid #334155;
+
+        }
+
+
+        .theme button:hover {
+
+            transform: translateY(-2px);
+
+            box-shadow:
+                0 0 20px rgba(56, 189, 248, .3);
+
+        }
+
+
+        /* ========================================
+           PROFILE
+        ======================================== */
+
+        .profile {
+
+            display: flex;
+
+            gap: 35px;
+
+            align-items: center;
+
+            flex-wrap: wrap;
+
+            margin-bottom: 35px;
+
+        }
+
+
+        /* PROFILE IMAGE */
+
+        .profile img {
+
+            width: 170px;
+
+            height: 170px;
+
+            border-radius: 50%;
+
+            object-fit: cover;
+
+            border: 5px solid #38bdf8;
+
+            padding: 3px;
+
+            background: #020617;
+
+            box-shadow:
+
+                0 0 0 3px rgba(56, 189, 248, .12),
+
+                0 0 30px rgba(56, 189, 248, .35);
+
+            transition: .4s;
+
+        }
+
+
+        .profile img:hover {
+
+            transform: scale(1.04);
+
+            box-shadow:
+
+                0 0 40px rgba(56, 189, 248, .55);
+
+        }
+
+
+        /* PROFILE INFO */
+
+        .info {
+
+            flex: 1;
+
+        }
+
+
+        .info h2 {
+
+            font-size: 32px;
+
+            color: #f8fafc;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .info h3 {
+
+            color: #38bdf8;
+
+            margin-bottom: 10px;
+
+            text-shadow:
+                0 0 15px rgba(56, 189, 248, .35);
+
+        }
+
+
+        .info p {
+
+            color: #b7c9dc;
+
+            line-height: 1.8;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        /* ========================================
+           SKILLS
+        ======================================== */
+
+        .skill {
+
+            display: flex;
+
+            gap: 10px;
+
+            flex-wrap: wrap;
+
+        }
+
+
+        .skill span {
+
+            background:
+                rgba(14, 165, 233, .12);
+
+            padding: 8px 15px;
+
+            border-radius: 50px;
+
+            color: #7dd3fc;
+
+            border:
+                1px solid
+                rgba(56, 189, 248, .25);
+
+            font-size: 14px;
+
+            font-weight: 600;
+
+            transition: .3s;
+
+        }
+
+
+        .skill span:hover {
+
+            background: #0284c7;
+
+            color: white;
+
+            box-shadow:
+                0 0 15px
+                rgba(14, 165, 233, .35);
+
+            transform: translateY(-2px);
+
+        }
+
+
+        /* ========================================
+           THEME COLOR BUTTONS
+        ======================================== */
+
+        .themeColor {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 10px;
+
+            margin-top: 15px;
+
+        }
+
+
+        .themeColor button {
+
+            flex: 1;
+
+            padding: 12px;
+
+            border: none;
+
+            border-radius: 10px;
+
+            cursor: pointer;
+
+            color: white;
+
+            font-weight: bold;
+
+            transition: .3s;
+
+        }
+
+
+        .themeColor button:hover {
+
+            transform: translateY(-3px);
+
+            box-shadow:
+                0 8px 20px
+                rgba(0, 0, 0, .3);
+
+        }
+
+
+        .html {
+
+            background: #0284c7;
+
+        }
+
+
+        .css {
+
+            background: #2563eb;
+
+        }
+
+
+        .js {
+
+            background: #0891b2;
+
+            color: white;
+
+        }
+
+
+        .bootstrap {
+
+            background: #1d4ed8;
+
+        }
+
+
+        /* ========================================
+           ROW
+        ======================================== */
+
+        .row {
+
+            display: flex;
+
+            gap: 30px;
+
+            margin-top: 30px;
+
+        }
+
+
+        .left {
+
+            flex: 2;
+
+        }
+
+
+        .right {
+
+            flex: 1;
+
+        }
+
+
+        /* ========================================
+           BOX
+        ======================================== */
+
+        .box {
+
+            background:
+                rgba(15, 23, 42, .75);
+
+            padding: 25px;
+
+            border-radius: 20px;
+
+            border:
+                1px solid
+                rgba(56, 189, 248, .15);
+
+            box-shadow:
+                0 10px 30px
+                rgba(0, 0, 0, .25);
+
+            margin-bottom: 20px;
+
+            transition: .3s;
+
+        }
+
+
+        .box:hover {
+
+            border-color:
+                rgba(56, 189, 248, .35);
+
+            box-shadow:
+
+                0 15px 40px
+                rgba(0, 0, 0, .35),
+
+                0 0 25px
+                rgba(14, 165, 233, .08);
+
+        }
+
+
+        .box h3 {
+
+            margin-bottom: 20px;
+
+            color: #38bdf8;
+
+        }
+
+
+        /* ========================================
+           INPUT
+        ======================================== */
+
+        .input-group {
+
+            margin-bottom: 18px;
+
+        }
+
+
+        .input-group label {
+
+            display: block;
+
+            margin-bottom: 6px;
+
+            font-weight: 600;
+
+            color: #cbd5e1;
+
+        }
+
+
+        .input-group input {
+
+            width: 100%;
+
+            padding: 13px;
+
+            background: #020617;
+
+            color: #e2e8f0;
+
+            border:
+                1px solid
+                #334155;
+
+            border-radius: 10px;
+
+            font-size: 15px;
+
+            transition: .3s;
+
+        }
+
+
+        .input-group input::placeholder {
+
+            color: #64748b;
+
+        }
+
+
+        .input-group input:focus {
+
+            outline: none;
+
+            border-color: #38bdf8;
+
+            box-shadow:
+
+                0 0 0 3px
+                rgba(56, 189, 248, .1),
+
+                0 0 20px
+                rgba(14, 165, 233, .15);
+
+        }
+
+
+        /* ========================================
+           MAIN BUTTON
+        ======================================== */
+
+        .btn {
+
+            width: 100%;
+
+            padding: 14px;
+
+            border: none;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #0284c7,
+                    #2563eb
+                );
+
+            color: white;
+
+            font-size: 16px;
+
+            font-weight: bold;
+
+            border-radius: 12px;
+
+            cursor: pointer;
+
+            transition: .3s;
+
+            box-shadow:
+                0 5px 20px
+                rgba(37, 99, 235, .2);
+
+        }
+
+
+        .btn:hover {
+
+            transform: translateY(-3px);
+
+            box-shadow:
+                0 10px 30px
+                rgba(37, 99, 235, .4);
+
+        }
+
+
+        /* ========================================
+           VISITOR COUNTER
+        ======================================== */
+
+        .counter {
+
+            text-align: center;
+
+            font-size: 55px;
+
+            font-weight: bold;
+
+            color: #38bdf8;
+
+            margin: 20px 0;
+
+            text-shadow:
+                0 0 25px
+                rgba(56, 189, 248, .4);
+
+        }
+
+
+        /* ========================================
+           MOBILE
+        ======================================== */
+
+        @media(max-width: 850px) {
+
+            .profile {
+
+                flex-direction: column;
+
+                text-align: center;
+
+            }
+
+
+            .row {
+
+                flex-direction: column;
+
+            }
+
+
+            .header {
+
+                flex-direction: column;
+
+                gap: 15px;
+
+            }
+
+        }
+
+
+        @media(max-width: 500px) {
+
+            body {
+
+                padding: 15px;
+
+            }
+
+
+            .card {
+
+                padding: 22px;
+
+            }
+
+
+            .header h1 {
+
+                font-size: 27px;
+
+            }
+
+
+            .profile img {
+
+                width: 145px;
+
+                height: 145px;
+
+            }
+
+
+            .info h2 {
+
+                font-size: 26px;
+
+            }
+
+
+            .themeColor {
+
+                display: grid;
+
+                grid-template-columns: 1fr 1fr;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <div class="container">
+
+        <div class="card">
+
+
+            <!-- =====================================
+                 HEADER
+            ====================================== -->
+
+            <div class="header">
+
+                <h1>
+                    Supitchaya Profile
+                </h1>
+
+
+                <div class="theme">
+
+                    <button
+                        class="light"
+                        id="lightMode"
+                    >
+                        ☀️ Light
+                    </button>
+
+
+                    <button
+                        class="dark"
+                        id="darkMode"
+                    >
+                        🌙 Dark
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- =====================================
+                 PROFILE
+            ====================================== -->
+
+            <div class="profile">
+
+
+                <!-- รูปโปรไฟล์ -->
+
+                <img
+                    src="profile.jpg"
+                    id="profileImage"
+                    alt="สุพิชญา บุญหลำ"
+                >
+
+
+                <div class="info">
+
+
+                    <!-- ชื่อ -->
+
+                    <h2 id="name">
+                        สุพิชญา บุญหลำ
+                    </h2>
+
+
+                    <!-- อาชีพ -->
+
+                    <h3 id="job">
+                        🎹 นักดนตรี
+                    </h3>
+
+
+                    <!-- เกี่ยวกับตัวเอง -->
+
+                    <p id="about">
+                        เป็นมือคีย์บอร์ดของวง WeAreNoise
+                        และชอบเล่นกีฬามากๆ
+                    </p>
+
+
+                    <!-- Skills -->
+
+                    <div class="skill">
+
+                        <span>
+                            HTML
+                        </span>
+
+                        <span>
+                            CSS
+                        </span>
+
+                        <span>
+                            JavaScript
+                        </span>
+
+                        <span>
+                            Bootstrap
+                        </span>
+
+                    </div>
+
+
+                    <!-- Theme Buttons -->
+
+                    <div class="themeColor">
+
+                        <button
+                            class="html"
+                            onclick="changeTheme('html')"
+                        >
+                            HTML
+                        </button>
+
+
+                        <button
+                            class="css"
+                            onclick="changeTheme('css')"
+                        >
+                            CSS
+                        </button>
+
+
+                        <button
+                            class="js"
+                            onclick="changeTheme('js')"
+                        >
+                            JavaScript
+                        </button>
+
+
+                        <button
+                            class="bootstrap"
+                            onclick="changeTheme('bootstrap')"
+                        >
+                            Bootstrap
+                        </button>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+            <!-- =====================================
+                 UPDATE + VISITOR
+            ====================================== -->
+
+            <div class="row">
+
+
+                <!-- LEFT -->
+
+                <div class="left">
+
+                    <div class="box">
+
+
+                        <h3>
+                            อัปเดตข้อมูล
+                        </h3>
+
+
+                        <!-- ชื่อ -->
+
+                        <div class="input-group">
+
+                            <label>
+                                ชื่อ
+                            </label>
+
+                            <input
+                                type="text"
+                                id="inputName"
+                                placeholder="ชื่อ"
+                            >
+
+                        </div>
+
+
+                        <!-- อาชีพ -->
+
+                        <div class="input-group">
+
+                            <label>
+                                อาชีพ
+                            </label>
+
+                            <input
+                                type="text"
+                                id="inputJob"
+                                placeholder="อาชีพ"
+                            >
+
+                        </div>
+
+
+                        <!-- เกี่ยวกับตัวเอง -->
+
+                        <div class="input-group">
+
+                            <label>
+                                เกี่ยวกับตัวเอง
+                            </label>
+
+                            <input
+                                type="text"
+                                id="inputAbout"
+                                placeholder="เกี่ยวกับตัวเอง"
+                            >
+
+                        </div>
+
+
+                        <!-- Update -->
+
+                        <button
+                            class="btn"
+                            id="updateBtn"
+                        >
+                            อัปเดตข้อมูล
+                        </button>
+
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT -->
+
+                <div class="right">
+
+                    <div class="box">
+
+
+                        <h3>
+                            จำนวนผู้เข้าชม
+                        </h3>
+
+
+                        <div
+                            class="counter"
+                            id="counter"
+                        >
+                            25
+                        </div>
+
+
+                        <button
+                            class="btn"
+                            id="addVisitor"
+                        >
+                            + เพิ่มผู้ชม
+                        </button>
+
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
+
+    <script>
+
+
+        /* ========================================
+           อัปเดตข้อมูล
+        ======================================== */
+
+        document
+            .getElementById("updateBtn")
+            .addEventListener("click", function () {
+
+
+                let name =
+                    document
+                    .getElementById("inputName")
+                    .value;
+
+
+                let job =
+                    document
+                    .getElementById("inputJob")
+                    .value;
+
+
+                let about =
+                    document
+                    .getElementById("inputAbout")
+                    .value;
+
+
+                /*
+                    ถ้ากรอกชื่อ
+                    ให้เปลี่ยนชื่อด้านบน
+                */
+
+                if (name.trim() !== "") {
+
+                    document
+                        .getElementById("name")
+                        .textContent = name;
+
+                }
+
+
+                /*
+                    ถ้ากรอกอาชีพ
+                */
+
+                if (job.trim() !== "") {
+
+                    document
+                        .getElementById("job")
+                        .textContent = job;
+
+                }
+
+
+                /*
+                    ถ้ากรอกเกี่ยวกับตัวเอง
+                */
+
+                if (about.trim() !== "") {
+
+                    document
+                        .getElementById("about")
+                        .textContent = about;
+
+                }
+
+
+                /*
+                    ล้างช่องกรอก
+                */
+
+                document
+                    .getElementById("inputName")
+                    .value = "";
+
+                document
+                    .getElementById("inputJob")
+                    .value = "";
+
+                document
+                    .getElementById("inputAbout")
+                    .value = "";
+
+            });
+
+
+
+        /* ========================================
+           ตัวนับผู้เข้าชม
+        ======================================== */
+
+        let visitor = 25;
+
+
+        document
+            .getElementById("addVisitor")
+            .addEventListener("click", function () {
+
+
+                visitor++;
+
+
+                document
+                    .getElementById("counter")
+                    .textContent = visitor;
+
+
+            });
+
+
+
+        /* ========================================
+           LIGHT MODE
+        ======================================== */
+
+        document
+            .getElementById("lightMode")
+            .addEventListener("click", function () {
+
+
+                document.body.style.background =
+
+                    "linear-gradient(" +
+                    "135deg," +
+                    "#dff6ff," +
+                    "#bae6fd," +
+                    "#60a5fa" +
+                    ")";
+
+
+                document.querySelector(".card")
+                    .style.background = "#ffffff";
+
+
+                document.querySelector(".card")
+                    .style.color = "#0f172a";
+
+
+                document.querySelector(".info h2")
+                    .style.color = "#0f172a";
+
+
+                document.querySelector(".info p")
+                    .style.color = "#475569";
+
+
+                document.querySelectorAll(".box")
+                    .forEach(function (box) {
+
+                        box.style.background = "#f8fcff";
+
+                    });
+
+
+                document.querySelectorAll(
+                    ".input-group input"
+                )
+                    .forEach(function (input) {
+
+                        input.style.background = "#ffffff";
+
+                        input.style.color = "#0f172a";
+
+                    });
+
+
+            });
+
+
+
+        /* ========================================
+           DARK MODE
+        ======================================== */
+
+        document
+            .getElementById("darkMode")
+            .addEventListener("click", function () {
+
+
+                document.body.style.background =
+
+                    "radial-gradient(" +
+                    "circle at 10% 20%," +
+                    "#075985 0%," +
+                    "transparent 30%)," +
+
+                    "radial-gradient(" +
+                    "circle at 90% 80%," +
+                    "#1d4ed8 0%," +
+                    "transparent 30%)," +
+
+                    "linear-gradient(" +
+                    "135deg," +
+                    "#020617," +
+                    "#06152d," +
+                    "#0b1f3a" +
+                    ")";
+
+
+                document.querySelector(".card")
+                    .style.background =
+                    "linear-gradient(" +
+                    "145deg," +
+                    "rgba(15,23,42,.97)," +
+                    "rgba(8,25,50,.95)" +
+                    ")";
+
+
+                document.querySelector(".card")
+                    .style.color = "#ffffff";
+
+
+                document.querySelector(".info h2")
+                    .style.color = "#f8fafc";
+
+
+                document.querySelector(".info p")
+                    .style.color = "#b7c9dc";
+
+
+                document.querySelectorAll(".box")
+                    .forEach(function (box) {
+
+                        box.style.background =
+                            "rgba(15,23,42,.75)";
+
+                    });
+
+
+                document.querySelectorAll(
+                    ".input-group input"
+                )
+                    .forEach(function (input) {
+
+                        input.style.background =
+                            "#020617";
+
+                        input.style.color =
+                            "#e2e8f0";
+
+                    });
+
+
+            });
+
+
+
+        /* ========================================
+           เปลี่ยนธีมจากปุ่ม
+           HTML / CSS / JavaScript / Bootstrap
+        ======================================== */
+
+        function changeTheme(theme) {
+
+
+            let card =
+                document.querySelector(".card");
+
+
+            let buttons =
+                document.querySelectorAll(".btn");
+
+
+            let title =
+                document.querySelector("h1");
+
+
+
+            /* HTML */
+
+            if (theme === "html") {
+
+                card.style.borderTop =
+                    "5px solid #0284c7";
+
+
+                title.style.color =
+                    "#0284c7";
+
+
+                buttons.forEach(function (button) {
+
+                    button.style.background =
+                        "linear-gradient(" +
+                        "90deg," +
+                        "#0284c7," +
+                        "#0369a1" +
+                        ")";
+
+                });
+
+            }
+
+
+
+            /* CSS */
+
+            if (theme === "css") {
+
+                card.style.borderTop =
+                    "5px solid #2563eb";
+
+
+                title.style.color =
+                    "#60a5fa";
+
+
+                buttons.forEach(function (button) {
+
+                    button.style.background =
+                        "linear-gradient(" +
+                        "90deg," +
+                        "#2563eb," +
+                        "#1d4ed8" +
+                        ")";
+
+                });
+
+            }
+
+
+
+            /* JavaScript */
+
+            if (theme === "js") {
+
+                card.style.borderTop =
+                    "5px solid #06b6d4";
+
+
+                title.style.color =
+                    "#22d3ee";
+
+
+                buttons.forEach(function (button) {
+
+                    button.style.background =
+                        "linear-gradient(" +
+                        "90deg," +
+                        "#0891b2," +
+                        "#0e7490" +
+                        ")";
+
+                    button.style.color =
+                        "white";
+
+                });
+
+            }
+
+
+
+            /* Bootstrap */
+
+            if (theme === "bootstrap") {
+
+                card.style.borderTop =
+                    "5px solid #3b82f6";
+
+
+                title.style.color =
+                    "#60a5fa";
+
+
+                buttons.forEach(function (button) {
+
+                    button.style.background =
+                        "linear-gradient(" +
+                        "90deg," +
+                        "#1d4ed8," +
+                        "#2563eb" +
+                        ")";
+
+                    button.style.color =
+                        "white";
+
+                });
+
+            }
+
+        }
+
+
+    </script>
+
+
+</body>
+
+</html>
